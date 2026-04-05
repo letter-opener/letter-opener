@@ -1,16 +1,17 @@
-## Hi there 👋
 
-<!--
-**letter-opener/letter-opener** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  
+ᢉ𐭩
+  
+  ‎‎
+    <img width="300" src="https://i.pinimg.com/736x/5a/d1/c0/5ad1c0cd1ddeff3c35e472360f1afa2a.jpg">
+</p>
 
-Here are some ideas to get you started:
+[***r**entry*](https://rentry.co/t4tpainter)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+<div align="center">
+
+
+
+</div>‎ ‎ ‎‎ ‎ 
